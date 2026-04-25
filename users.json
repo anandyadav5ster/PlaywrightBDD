@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "username": "standard_user",
+    "password": "process.env.ADMIN_PASSWORD"
+  },
+  "invalid": {
+    "username": "test",
+    "password": "test@123"
+  }
+}
